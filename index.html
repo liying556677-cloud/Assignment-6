@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Assignment-6</title>
+    </head>
+
+    <body>
+        <form id="signup_form" style="background-color: lightblue;">
+            <h2>Sign Up</h2>
+            <label for="name_signup">User's Name:</label>
+            <input type="text" id="name_signup"><br><br>
+            <label for="birthday">Date of Birth:</label>
+            <input type="date" id="birthday"><br><br>
+            <label for="email_signup">Email:</label>
+            <input type="email" id="email_signup"><br><br>
+            <label for="password_signup">Password:</label>
+            <input type="password" id="password_signup"><br><br>
+            <button type="submit" id="btnSignUp">Sign Up</button>
+        </form>
+           
+        <form id="login_form" style="background-color: rgb(122, 101, 224);">
+            <h2>Log In</h2>
+            <label for="email_login">Email:</label>
+            <input type="email" id="email_login"><br><br>
+            <label for="password_login">Password:</label>
+            <input type="password" id="password_login"><br><br>
+            <button type="submit" id="btnLogIn">Log In</button>
+        </form>
+
+        <div id="result" style="background-color: rgb(235, 89, 118);"></div><br><br>
+
+        <button id="btnLogout">Log Out</button>
+        
+        <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-auth-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-database-compat.js"></script>
+        
+        <script src="script.js"></script>
+
+    </body>
+</html>
